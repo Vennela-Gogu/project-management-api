@@ -80,6 +80,9 @@ POSTGRES_DB=project_management
 ---
 
 # Running with Docker
+## clone the repository
+   git clone https://github.com/Vennela-Gogu/project-management-api.git
+   cd project-management-api
 
 ## Build and Start the containers
 
