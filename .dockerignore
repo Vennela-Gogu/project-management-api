@@ -1,0 +1,41 @@
+# Git
+.git
+.gitignore
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+
+# Environment
+.env
+
+# Tests
+tests/
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Database
+*.db
+test.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Documentation
+README.md
+
+# OS Files
+.DS_Store
+Thumbs.db
